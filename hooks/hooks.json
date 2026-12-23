@@ -1,0 +1,13 @@
+{
+  "description": "moneylint: check money handling as it is written",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/pre-tool-use.mjs\"", "timeout": 20 }
+        ]
+      }
+    ]
+  }
+}

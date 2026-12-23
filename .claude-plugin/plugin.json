@@ -1,0 +1,10 @@
+{
+  "name": "moneylint",
+  "description": "Code that handles money, checked for the ways it loses it: toFixed rounding the wrong value, float equality on amounts, unrounded division, and amounts compared across different tax bases. Provable findings fail; name-based judgements only warn.",
+  "version": "1.0.0",
+  "keywords": ["money", "currency", "billing", "linter", "claude-code"],
+  "license": "MIT",
+  "author": { "name": "Varun S.", "url": "https://github.com/varun642002" },
+  "homepage": "https://github.com/varun642002/moneylint",
+  "icon": "./.claude-plugin/icon.png"
+}
